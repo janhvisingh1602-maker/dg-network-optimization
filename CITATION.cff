@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite the original project report when referencing this research."
+title: "Performance analysis of power distribution network using optimization algorithms by optimizing the size of distributed generation"
+authors:
+  - family-names: Singh
+    given-names: Janhvi
+type: dataset
